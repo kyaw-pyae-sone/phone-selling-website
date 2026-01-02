@@ -1,0 +1,21 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Databases
+db.sqlite3
+
+# IDEs
+.idea/
+.vscode/
+
+# Media and Static
+media/
+# (Optional) If you want to keep static files but not collected ones
+# static/
+
+# Environments
+venv/
+env/
+.env
